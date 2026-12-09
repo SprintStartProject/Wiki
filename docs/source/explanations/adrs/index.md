@@ -25,6 +25,7 @@
 | [adr-020-llm-context-aware-chunking](adr-020-llm-context-aware-chunking.md) | LLM-Based Context-Aware Chunking | ✅ Accepted |
 | [adr-021-contribution-evidence](adr-021-contribution-evidence.md) | Per-file contribution evidence | ✅ Accepted |
 | [adr-022-knowledge-packets](adr-022-knowledge-packets.md) | Leaver knowledge as typed, linked knowledge packets | 📝 Proposed |
+| [adr-023-interview-sessions](adr-023-interview-sessions.md) | Exit interview as a backend-owned session on the agent loop | 📝 Proposed |
 ```{toctree}
 :hidden:
 
@@ -50,4 +51,5 @@ adr-019-keycloakify-login-theme
 adr-020-llm-context-aware-chunking
 adr-021-contribution-evidence
 adr-022-knowledge-packets
+adr-023-interview-sessions
 ```
