@@ -57,7 +57,7 @@ Leaver side, authorised by the signed-in user being the departing member:
 | Endpoint | Purpose |
 |---|---|
 | `GET /api/v1/me/interview` | Their open departure and its session, if any |
-| `POST /api/v1/me/interview/sessions` | Start, or resume the open session |
+| `POST /api/v1/me/interview/sessions` | Start, or resume the open session; the agent's opening message is already in the returned session |
 | `GET /api/v1/me/interview/sessions/{id}` | Messages, answers and progress |
 | `POST /api/v1/me/interview/sessions/{id}/messages` | Send a message; the reply streams as server-sent events in the buddy's event format (`token`, `tool_use`, `done`) |
 | `POST /api/v1/me/interview/sessions/{id}/end` | End the session; moves the departure to `KNOWLEDGE_ADDED` |
